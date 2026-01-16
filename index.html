@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lyon De Camargo | Técnico em Informática</title>
+
+  <!-- AOS CSS (animações) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
   <style>
     :root {
       --amarelo: #FFD633;
@@ -85,6 +89,11 @@
       text-decoration: none;
       font-weight: bold;
       border-radius: 4px;
+      transition: transform 0.3s ease;
+    }
+
+    .contato a:hover {
+      transform: scale(1.05);
     }
 
     footer {
@@ -98,29 +107,31 @@
 <body>
 
   <header>
-    <h1>LYON DE CAMARGO</h1>
-    <h2>TÉCNICO EM INFORMÁTICA</h2>
+    <h1 data-aos="fade-up">LYON DE CAMARGO</h1>
+    <h2 data-aos="fade-up" data-aos-delay="200">TÉCNICO EM INFORMÁTICA</h2>
   </header>
 
-  <section class="sobre">
+  <section class="sobre" data-aos="fade-right">
     <h3>Sobre</h3>
     <p>
-      Técnico em informática com atuação em manutenção de desktops e notebooks, oferecendo soluções técnicas eficientes, diagnóstico preciso e atendimento profissional em Mogi das Cruzes – SP.
+      Técnico em informática com atuação em manutenção de desktops e notebooks,
+      oferecendo soluções técnicas eficientes, diagnóstico preciso e atendimento
+      profissional em Mogi das Cruzes – SP.
     </p>
   </section>
 
-  <section class="servicos">
+  <section class="servicos" data-aos="fade-left">
     <h3>Serviços</h3>
     <ul>
-      <li>Manutenção preventiva e corretiva</li>
-      <li>Formatação e reinstalação de sistemas</li>
-      <li>Limpeza técnica e upgrades</li>
-      <li>Remoção de vírus e otimização de desempenho</li>
-      <li>Backup e recuperação de dados</li>
+      <li data-aos="zoom-in">Manutenção preventiva e corretiva</li>
+      <li data-aos="zoom-in" data-aos-delay="100">Formatação e reinstalação de sistemas</li>
+      <li data-aos="zoom-in" data-aos-delay="200">Limpeza técnica e upgrades</li>
+      <li data-aos="zoom-in" data-aos-delay="300">Remoção de vírus e otimização de desempenho</li>
+      <li data-aos="zoom-in" data-aos-delay="400">Backup e recuperação de dados</li>
     </ul>
   </section>
 
-  <section class="contato">
+  <section class="contato" data-aos="zoom-in">
     <h3>Contato</h3>
     <p>Atendimento em Mogi das Cruzes – SP</p>
     <a href="https://wa.me/5511954244246" target="_blank">Falar pelo WhatsApp</a>
@@ -129,6 +140,15 @@
   <footer>
     © Lyon De Camargo – Técnico em Informática
   </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 900,
+      once: true
+    });
+  </script>
 
 </body>
 </html>
